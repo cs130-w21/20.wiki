@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home] https://github.com/cs130-w21/20/wiki
+* [Home] (https://github.com/cs130-w21/20/wiki)
 
 **Getting Started/Installation**
 * [Windows]
