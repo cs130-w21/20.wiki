@@ -1,16 +1,5 @@
 Welcome to the wiki! 
 
-## What is StocksMeetsBagel?
-
-## Resources
-
-## Installing and Running 
-
-## User Guide 
-
-## Error Messages 
-
-
 | About StockMeetsBagel | Setup Guide | User Guide |
 | ----- | ----- | ----- | 
 | [About StockMeetsBagel]() | [Setup Guide]() | [User Guide]() | 
