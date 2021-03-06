@@ -2,7 +2,7 @@
 
 #### A Need: 
 At our core, humans are social creatures who **seek to understand others and be understood**.
-As such, many are looking for **love**. One of the most common complaints amongst our single
+As such, many are looking for **love** ❤️. One of the most common complaints amongst our single
 millennial peers is that online dating apps are too superficial. Many have expressed a desire to get to
 know someone on a more meaningful level, but given limited information such as photos and
 hobbies (which are generally fairly homogenous), this is difficult. 
@@ -15,7 +15,7 @@ of their future partners from a much deeper perspective**.
 There are lots of ways to get to know someone and whether or not they hold the same
 values as you, and one of them is by looking at their **investment choices**. Especially in a situation
 where both parties are interested in long-term partnership, it would serve them well to understand if
-they are compatible in terms of their attitudes towards investment.
+they are compatible in terms of their attitudes towards investment 
 
 An investment contains many metrics that can tell us a lot about someone’s personality and
 values, such as whether they are:
@@ -36,7 +36,7 @@ worrying about giving out too much information about themselves.
 
 ## What does StockMeetsBagel actually do? 
 
-StockMeetsBagel is a web application that features ***two major functions***: generating a personality profile based on the user’s portfolio and determining compatibility between two people based on their profiles. Both
+StockMeetsBagel 🥯 is a web application that features ***two major functions***: generating a personality profile based on the user’s portfolio and determining compatibility between two people based on their profiles. Both
 features employ a portfolio algorithm which appropriately weighs different stock metrics to build a
 complete picture of the user’s personality. The web application prioritizes ease of use for the general
 population and will be **operational on multiple device types**, particularly mobile and desktop.
@@ -52,4 +52,4 @@ explanations for the result.
 
 ## Getting Started
 
-Now that you know all about StockMeetsBagel, why don't you go try it out for yourself? Head over to our [Setup Guide](https://github.com/cs130-w21/20/wiki/Setup-Guide) to install StockMeetsBagel and then our [User Guide](https://github.com/cs130-w21/20/wiki/User-Guide) to start using it! 
+Now that you know all about StockMeetsBagel, why don't you go try it out for yourself? Head over to our [Setup Guide](https://github.com/cs130-w21/20/wiki/Setup-Guide) to install StockMeetsBagel and then our [User Guide](https://github.com/cs130-w21/20/wiki/User-Guide) to start using it! 👍 
