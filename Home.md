@@ -1,6 +1,6 @@
 Welcome to the *StockMeetsBagel* Wiki! 
 
-Here you can find information about this project, how to set it up, and how you can use it. If this is your first time using StockMeetsBagel, simply head over to the Setup Guide to install and then the User Guide to try it out. Thank you! 
+Here you can find information about this project, how to set it up, and how you can use it. If this is your first time using StockMeetsBagel, simply head over to the [Setup Guide](https://github.com/cs130-w21/20/wiki/Setup-Guide) to install and then the [User Guide](https://github.com/cs130-w21/20/wiki/User-Guide) to try it out. Thank you! 
 
 ## Quick Navigation
 | About StockMeetsBagel | Setup Guide | User Guide |
