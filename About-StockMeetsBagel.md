@@ -1,10 +1,14 @@
 ## Motivation/Concept
 
+#### A Need: 
 At our core, humans are social creatures who **seek to understand others and be understood**.
 As such, many are looking for **love**. One of the most common complaints amongst our single
 millennial peers is that online dating apps are too superficial. Many have expressed a desire to get to
 know someone on a more meaningful level, but given limited information such as photos and
-hobbies (which are generally fairly homogenous), this is difficult. There is therefore a **need for a
+hobbies (which are generally fairly homogenous), this is difficult. 
+
+#### Our Solution:
+There is therefore a **need for a
 product that helps potential friends and couples understand their compatibility and the inner psyche
 of their future partners from a much deeper perspective**.
 
@@ -20,6 +24,7 @@ values, such as whether they are:
 * social (**Attachment and Dependence score**)
 * emotional (**Sentimentality and Empathy score**)
 
+#### What We Wish to Accomplish:
 Our vision is to evaluate compatibility based on these metrics. **We want to create a web
 application that compares two portfolios, gathers information about them, generates a
 compatibility index, and explains the reasoning behind our deductions**.
