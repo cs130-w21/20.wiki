@@ -39,10 +39,10 @@ worrying about giving out too much information about themselves 👥✔️
 StockMeetsBagel 🥯 is a web application that features ***two major functions***: generating a personality profile based on the user’s portfolio and determining compatibility between two people based on their profiles. Both
 features employ a portfolio algorithm which appropriately weighs different stock metrics to build a
 complete picture of the user’s personality. The web application prioritizes ease of use for the general
-population and will be **operational on multiple device types**, particularly mobile and desktop.
+population and will be **operational on multiple device types**, particularly mobile and desktop 📱💻 
 
-1. Portfolio input is accomplished through **manual entry** into a webform, collecting the name
-and share (quantity) of stocks. After saving the user’s input to a database, a **session ID** is generated to
+1. Portfolio input is accomplished through **manual entry** 🖱️ into a webform, collecting the name
+and share (quantity) of stocks. After saving the user’s input to a database, a **session ID** 🆔 is generated to
 enable revisiting the results of the user’s portfolio analysis. Using an algorithm of our own design,
 the web application generates a **personality profile** 📄 based on the user’s portfolio, including
 personality categories, percentages describing how much the user fits into those categories, and
