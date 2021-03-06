@@ -2,12 +2,13 @@
 
 * [Home](https://github.com/cs130-w21/20/wiki)
 
-**Getting Started/Installation**
-* [Windows]
-* [MacOs]
+* [About StockMeetsBagel]()
 
-**Usage Guide**
+* [Setup Guide]()
 
-**Demo**
+* [User Guide]()
 
-**How to Deploy?**
+* [Error Messages]()
+
+* [Demo]()
+
