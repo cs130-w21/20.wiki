@@ -1,5 +1,5 @@
 ## Setup
-You will need to have Python installed. If you don't, you can download Python 3 for [Windows](https://www.python.org/downloads/windows/) or [MacOs](https://www.python.org/downloads/mac-osx/) depending on your machine. You will need either at least Python 3.5 or at least Python 2.7. 
+You will need to have Python installed. If you don't, you can download Python 3 for [Windows](https://www.python.org/downloads/windows/) or [MacOs](https://www.python.org/downloads/mac-osx/) depending on your machine. You will need either at least `Python 3.5` or at least `Python 2.7`. 
 
 It is recommended to install dependencies for this project in a virtual environment. Python 3 comes with `venv`, while Python 2 needs `virtualenv`. Instructions here are from [Flask's docs](https://flask.palletsprojects.com/en/1.1.x/installation/#python-version).
 
@@ -37,9 +37,13 @@ Additional Windows (Powershell) Note:
 If you are given the error message: 
 - venv\Scripts\Activate.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
 
-try this to allow:
+try this before running the above command again:
 ```
-> powershell -ExecutionPolicy Bypass -File script.ps1 
+> Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+but remember to revert the Execution Policy when you are done running the script with 
+```
+> Set-ExecutionPolicy Restricted -Scope CurrentUser
 ```
 
 ### Install dependencies
