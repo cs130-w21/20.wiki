@@ -1,4 +1,6 @@
-Welcome to the wiki! 
+Welcome to the *StockMeetsBagel* Wiki! 
+
+Here you can find information about this project, how to set it up, and how you can use it. 
 
 | About StockMeetsBagel | Setup Guide | User Guide |
 | ----- | ----- | ----- | 
