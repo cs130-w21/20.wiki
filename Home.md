@@ -10,6 +10,7 @@ Welcome to the wiki!
 
 ## Error Messages 
 
+
 About StockMeetsBagel | Setup Guide | User Guide 
 --- | --- | --- | --- 
 [About StockMeetsBagel]() | [Setup Guide]() | [User Guide]() | [Error Messages]()
