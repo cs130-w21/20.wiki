@@ -5,7 +5,7 @@ Here you can find information about this project, how to set it up, and how you 
 ## Quick Navigation
 | About StockMeetsBagel | Setup Guide | User Guide |
 | ----- | ----- | ----- | 
-| insert pic | insert pic | insert pic |
+| ![](https://github.com/cs130-w21/20/blob/wiki-images/wiki-images/Information.png) | ![](https://github.com/cs130-w21/20/blob/wiki-images/wiki-images/Screwdriver_Wrench.png) | ![](https://github.com/cs130-w21/20/blob/wiki-images/wiki-images/Trend.png) |
 | [About StockMeetsBagel]() | [Setup Guide]() | [User Guide]() | 
 | Introducing StockMeetsBagel - why you should try it and what it does | How to install StockMeetsBagel on your computer | A step-by-step guide to running and using StockMeetsBagel |
 
