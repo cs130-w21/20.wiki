@@ -9,12 +9,16 @@ product that helps potential friends and couples understand their compatibility 
 of their future partners from a much deeper perspective**.
 
 There are lots of ways to get to know someone and whether or not they hold the same
-values as you, and one of them is by looking at their investment **choices**. Especially in a situation
+values as you, and one of them is by looking at their **investment choices**. Especially in a situation
 where both parties are interested in long-term partnership, it would serve them well to understand if
 they are compatible in terms of their attitudes towards investment.
 
 An investment contains many metrics that can tell us a lot about someone’s personality and
-values, such as whether they are adventurous (**Exploratory Excitability and Extravagance score**), impulsive (**Impulsiveness and Disorderliness score**), social (**Attachment and Dependence score**), or emotional (**Sentimentality and Empathy score**). 
+values, such as whether they are:
+* adventurous (**Exploratory Excitability and Extravagance score**)
+* impulsive (**Impulsiveness and Disorderliness score**)
+* social (**Attachment and Dependence score**)
+* emotional (**Sentimentality and Empathy score**)
 
 Our vision is to evaluate compatibility based on these metrics. **We want to create a web
 application that compares two portfolios, gathers information about them, generates a
@@ -37,16 +41,9 @@ and share (quantity) of stocks. After saving the user’s input to a database, a
 enable revisiting the results of the user’s portfolio analysis. Using an algorithm of our own design,
 the web application generates a personality profile based on the user’s portfolio, including
 personality categories, percentages describing how much the user fits into those categories, and
-explanations for the result. The algorithm requires interfacing with a stock API to gather metric data.
-The **profile** is displayed on a web page associated with the user’s session ID.
+explanations for the result. The **profile** is displayed on a web page associated with the user’s session ID.
 
-2. The application also allows comparing a profile with another user. Requesting this process
-through a button on the website, a link is generated for the current user (User 1) to give to another
-person (User 2). The link leads to a page with a button walking User 2 through the appropriate steps
-to generate a profile along with their own session ID. The page also displays a message indicating
-the application is waiting for User 2’s input. Once User 2 has completed the form, the results of a
-compatibility algorithm is displayed at the link in a similar manner to the personal profile. The compatibility link may expire after a predetermined time period if User 2 does not complete the form,
-after which the process will have to be restarted.
+2. The application also allows **comparing a profile with another user**. A user can enter their own session ID as well as another user's session ID to start comparing. The results of a compatibility algorithm will be displayed to show their overall compatibility, their personality category compatibilities, and explanations for the result. 
 
 ## Getting Started
 
