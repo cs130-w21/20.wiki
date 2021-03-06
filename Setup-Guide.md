@@ -33,6 +33,13 @@ On Windows:
 ```
 > venv\Scripts\activate
 ```
+Additional Windows (Powershell) Note:
+If you are given the error message: 
+- venv\Scripts\Activate.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+try this to allow:
+'''
+> powershell -ExecutionPolicy Bypass -File script.ps1 
+'''
 
 ### Install dependencies
 Within the activated environment, run the following command to install dependencies (Windows/Unix):
