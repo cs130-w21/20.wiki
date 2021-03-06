@@ -41,7 +41,7 @@ try this before running the above command again:
 ```
 > Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
-but remember to revert the Execution Policy when you are done running the script with 
+but remember to revert the Execution Policy when you are done running the script with: 
 ```
 > Set-ExecutionPolicy Restricted -Scope CurrentUser
 ```
