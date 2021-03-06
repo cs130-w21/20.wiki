@@ -44,9 +44,9 @@ population and will be **operational on multiple device types**, particularly mo
 1. Portfolio input is accomplished through **manual entry** into a webform, collecting the name
 and share (quantity) of stocks. After saving the user’s input to a database, a **session ID** is generated to
 enable revisiting the results of the user’s portfolio analysis. Using an algorithm of our own design,
-the web application generates a personality profile based on the user’s portfolio, including
+the web application generates a **personality profile** based on the user’s portfolio, including
 personality categories, percentages describing how much the user fits into those categories, and
-explanations for the result. The **profile** is displayed on a web page associated with the user’s session ID.
+explanations for the result. 
 
 2. The application also allows **comparing a profile with another user**. A user can enter their own session ID as well as another user's session ID to start comparing. The results of a compatibility algorithm will be displayed to show their overall compatibility, their personality category compatibilities, and explanations for the result. 
 
