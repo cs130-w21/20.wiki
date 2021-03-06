@@ -1,4 +1,6 @@
 ## Setup
+You will need to have Python installed. If you don't, you can download Python 3 for [Windows](https://www.python.org/downloads/windows/) or [MacOs](https://www.python.org/downloads/mac-osx/) depending on your machine. You will need either at least Python 3.5 or at least Python 2.7. 
+
 It is recommended to install dependencies for this project in a virtual environment. Python 3 comes with `venv`, while Python 2 needs `virtualenv`. Instructions here are from [Flask's docs](https://flask.palletsprojects.com/en/1.1.x/installation/#python-version).
 
 ### Create an environment
