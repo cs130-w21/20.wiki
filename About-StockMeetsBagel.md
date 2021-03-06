@@ -15,7 +15,7 @@ of their future partners from a much deeper perspective**.
 There are lots of ways to get to know someone and whether or not they hold the same
 values as you, and one of them is by looking at their **investment choices**. Especially in a situation
 where both parties are interested in long-term partnership, it would serve them well to understand if
-they are compatible in terms of their attitudes towards investment 
+they are compatible in terms of their attitudes towards investment 📈 
 
 An investment contains many metrics that can tell us a lot about someone’s personality and
 values, such as whether they are:
@@ -32,7 +32,7 @@ compatibility index, and explains the reasoning behind our deductions**.
 Another important consideration is **privacy**. Our culture has an aversion to talking about
 assets, and so both parties should be able to provide information without worrying about judgement
 from the other. There should also be **anonymity** so that users can safely utilize our product without
-worrying about giving out too much information about themselves.
+worrying about giving out too much information about themselves 👥✔️ 
 
 ## What does StockMeetsBagel actually do? 
 
@@ -44,7 +44,7 @@ population and will be **operational on multiple device types**, particularly mo
 1. Portfolio input is accomplished through **manual entry** into a webform, collecting the name
 and share (quantity) of stocks. After saving the user’s input to a database, a **session ID** is generated to
 enable revisiting the results of the user’s portfolio analysis. Using an algorithm of our own design,
-the web application generates a **personality profile** based on the user’s portfolio, including
+the web application generates a **personality profile** 📄 based on the user’s portfolio, including
 personality categories, percentages describing how much the user fits into those categories, and
 explanations for the result. 
 
