@@ -13,8 +13,6 @@ StockMeetsBagel is super easy to use 😁 From our home page you can create your
 ***
 ### Creating your Own Profile 
 1️⃣ You'll want to be at the **Home Page** to create your profile. In the appropriate boxes, enter the `symbols` and `number of shares` of each of the stocks in your portfolio, one at a time ✅ 
-   - `symbols` should be a valid stock ticker (such as GME) that does not belong to an ETF. 
-   - `number of shares` should be a positive integer 
 > <img src = "https://github.com/cs130-w21/20/blob/wiki-images/wiki-images/Other%20Page%20Images/Add%20Stocks.png" width = 400>
 2️⃣ Once you've entered all of stock portfolio, go ahead and click **"Get My Results"** to generate your **profile**. 
    - If you're not happy with your stock portfolio, click on the `x` next to a stock entry to remove it before clicking on **"Get My Results"**
