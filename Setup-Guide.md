@@ -1,4 +1,4 @@
-## Setup
+## Setup 🔧 
 You will need to have Python installed. If you don't, you can download Python 3 for [Windows](https://www.python.org/downloads/windows/) or [MacOs](https://www.python.org/downloads/mac-osx/) depending on your machine. You will need either at least `Python 3.5` or at least `Python 2.7`. 
 
 It is recommended to install dependencies for this project in a virtual environment. Python 3 comes with `venv`, while Python 2 needs `virtualenv`. Instructions here are from [Flask's docs](https://flask.palletsprojects.com/en/1.1.x/installation/#python-version).
@@ -34,13 +34,14 @@ On Windows:
 > venv\Scripts\activate
 ```
 Additional Windows (Powershell) Note:
-If you are given an error message similar to this: 
+
+**If** you are given an error message similar to this: 
 ```
 > venv\Scripts\Activate.ps1 cannot be loaded because running scripts is disabled on this system. 
 For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
 ```
 
-***as administrator*** try this before running the above command again:
+Then, ***as administrator***, try this before running the above command again:
 ```
 > Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
@@ -49,7 +50,7 @@ but remember to revert the Execution Policy when you are no longer using the app
 > Set-ExecutionPolicy Restricted -Scope CurrentUser
 ```
 
-### Install dependencies
+### Install dependencies ⬇️ 
 Within the activated environment, run the following command to install dependencies (Windows/Unix):
 ```
 $ pip install -r requirements.txt
@@ -63,10 +64,9 @@ If you are running the application for the first time, you will need to initiali
 $ flask init-db
 ```
 
-### Running StockMeetsBagel
+### Running StockMeetsBagel 📈🥯 
 You will follow these steps any time you want to run the application and **have already activated the virtual environment, installed the dependencies, and initialized the database**.
 
-#### Run flask:
 On Mac and Linux:
 ```
 $ export FLASK_APP=flaskr
