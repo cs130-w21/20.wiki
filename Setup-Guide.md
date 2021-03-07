@@ -67,13 +67,11 @@ You will follow these steps any time you want to run the application and **have 
 On Mac and Linux:
 ```
 $ export FLASK_APP=flaskr
-$ export FLASK_ENV=development
 $ flask run
 ```
 On Windows (PowerShell):
 ```
 > $env:FLASK_APP = "flaskr"
-> $env:FLASK_ENV = "development"
 > flask run
 ```
 You will see a similar output in the terminal:
@@ -87,7 +85,7 @@ You will see a similar output in the terminal:
 * Debugger PIN: 855-212-761
 ```
 #### Interact with StockMeetsBagel in your internet browser:
-Open your choice of internet browser. Visit [http://127.0.01:5000](http://127.0.01:5000) and you should be all good to start using the application! Head over to our [User Guide](https://github.com/cs130-w21/20/wiki/User-Guide) to see how to use it! 
+You're almost done! Open your choice of internet browser. Visit [http://127.0.01:5000](http://127.0.01:5000) and you should be all good to start using the application! Head over to our [User Guide](https://github.com/cs130-w21/20/wiki/User-Guide) to see how to use it! 👍 
 
 
 
