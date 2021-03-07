@@ -51,7 +51,7 @@ but remember to revert the Execution Policy when you are no longer using the app
 ```
 
 ### Install dependencies ⬇️ 
-Within the activated environment, run the following command to install dependencies (Windows/Unix):
+**Within the activated environment and after you have cloned the code repository**, run the following command to install dependencies (Windows/Unix):
 ```
 $ pip install -r requirements.txt
 ```
