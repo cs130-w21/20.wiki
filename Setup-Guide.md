@@ -41,7 +41,7 @@ try this before running the above command again:
 ```
 > Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
-but remember to revert the Execution Policy when you are done running the script with: 
+but remember to revert the Execution Policy when you are no longer using the application: 
 ```
 > Set-ExecutionPolicy Restricted -Scope CurrentUser
 ```
@@ -59,3 +59,37 @@ If you are running the application for the first time, you will need to initiali
 ```
 $ flask init-db
 ```
+
+### Running StockMeetsBagel
+You will follow these steps any time you want to run the application and **have already activated the virtual environment, installed the dependencies, and initialized the database**.
+
+#### Run flask:
+On Mac and Linux:
+```
+$ export FLASK_APP=flaskr
+$ export FLASK_ENV=development
+$ flask run
+```
+On Windows (PowerShell):
+```
+> $env:FLASK_APP = "flaskr"
+> $env:FLASK_ENV = "development"
+> flask run
+```
+You will see a similar output in the terminal:
+```
+* Serving Flask app "flaskr"
+* Environment: development
+* Debug mode: on
+* Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+* Restarting with stat
+* Debugger is active!
+* Debugger PIN: 855-212-761
+```
+#### Interact with StockMeetsBagel in your internet browser:
+Open your choice of internet browser. Visit [http://127.0.01:5000](http://127.0.01:5000) and you should be all good to start using the application! Head over to our [User Guide](https://github.com/cs130-w21/20/wiki/User-Guide) to see how to use it! 
+
+
+
+
+
