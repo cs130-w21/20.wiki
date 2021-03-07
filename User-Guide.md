@@ -29,7 +29,7 @@ StockMeetsBagel is super easy to use 😁 From our home page you can create your
 4️⃣ After clicking on **Compare Our Results**, you'll be taken to the **Compare Page**, where you can enter `Your ID` as well as your `Partner's ID`. Next, just click on **Find Your Compatibility** to see how well you guys match up! 
 > <img src = "https://github.com/cs130-w21/20/blob/wiki-images/wiki-images/Other%20Page%20Images/Enter%20Another%20ID.png" width = 600> 
 5️⃣ You will now be able to see **Your Compatibility** as well as view all kinds of information regarding what that means for the two of you 🔎📖 
-> <img src = "https://github.com/cs130-w21/20/blob/master/wiki-images/Other%20Page%20Images/Compatibility%20Generated.png" width = 600> 
+> <img src = "https://github.com/cs130-w21/20/blob/wiki-images/wiki-images/Other%20Page%20Images/Compatibilty%20Generated.png" width = 600> 
    - Once again, feel free to click on the `+` in the **category compatibility scores** to find out more about what each of the scores says about the two of you! 🧐 
 > <img src = "https://github.com/cs130-w21/20/blob/wiki-images/wiki-images/Other%20Page%20Images/Compatibility%20Explanation.png" width = 400 >
 ***
