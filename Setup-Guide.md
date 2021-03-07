@@ -36,7 +36,8 @@ On Windows:
 Additional Windows (Powershell) Note:
 If you are given an error message similar to this: 
 ```
-> venv\Scripts\Activate.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+> venv\Scripts\Activate.ps1 cannot be loaded because running scripts is disabled on this system. 
+For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
 ```
 
 ***as administrator*** try this before running the above command again:
